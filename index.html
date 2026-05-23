@@ -1,0 +1,170 @@
+﻿<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>சிறுதானியங்கள்</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,500,0,0&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="header">
+        <div class="header__brand">
+            <span class="material-symbols-outlined header__icon">spa</span>
+            <div>
+                <h1>சிறுதானியங்கள்</h1>
+                <p>உணவின் உண்மையான சக்தியை உங்கள் சமையலறைக்கு</p>
+            </div>
+        </div>
+        <nav class="nav">
+            <a href="#featured">முக்கிய மிலெட்ஸ்</a>
+            <a href="#about">பற்றி</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero__copy">
+                <span class="eyebrow">உணவின் நம்பிக்கை</span>
+                <h2>முதன்மையான உயிரணுக்கள் மற்றும் நீண்ட நாள் சக்தியை பெறுங்கள்</h2>
+                <p>சிறுதானியங்கள் இயற்கையான முழு தானியம் மூலம் உடல் மற்றும் மனதில் சமநிலை கொண்ட உணவுப் பயணத்தை வழங்குகின்றன.</p>
+                <div class="hero__actions">
+                    <button class="cta-button" onclick="scrollToFeatured()">முக்கிய மிலெட்ஸ்</button>
+                    <button class="secondary-button" onclick="scrollToAbout()">மேலும் அறிக</button>
+                </div>
+            </div>
+            <div class="hero__visual">
+                <div class="hero__card">
+                    <span class="hero__badge">வர்த்தகத் தேர்வு</span>
+                    <img src="{{ url_for('static', filename='sirudhaniyam.jpeg') }}" alt="சிறுதானியங்கள்">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section section--light">
+            <div class="section__intro">
+                <span class="eyebrow">ஏன் சிறுதானியங்கள்?</span>
+                <h2>நிலையான ஆரோக்கியத்திற்கான புரட்சியான உணவு</h2>
+                <p>முழு தானியத்தின் ஊட்டச்சத்து மற்றும் நார்ச்சத்து உடற் ஆரோக்கியத்தை மேம்படுத்துகிறது, நீண்ட நேர உணர்வை தருகிறது மற்றும் சர்க்கரை கட்டுப்பாடு சேமிக்கிறது.</p>
+            </div>
+            <div class="about__grid">
+                <article class="feature-card">
+                    <span class="material-symbols-outlined feature-card__icon">bolt</span>
+                    <h3>நிலையான சக்தி</h3>
+                    <p>அணைத்து நாளும் நிரம்பிய உணர்வுடன் செயல்பட உதவும்.</p>
+                </article>
+                <article class="feature-card">
+                    <span class="material-symbols-outlined feature-card__icon">health_and_safety</span>
+                    <h3>ஆரோக்கிய ஊட்டச்சத்து</h3>
+                    <p>கால்சியம், இரும்பு, புரதம், நார்ச்சத்து போன்ற முதன்மை ஊட்டக்கூறுகள்.</p>
+                </article>
+                <article class="feature-card">
+                    <span class="material-symbols-outlined feature-card__icon">restaurant</span>
+                    <h3>பல்துறை சமையல்</h3>
+                    <p>கூழ், சாதம், ரொட்டி, உப்புமா, பொரியல் ஆகியவற்றில் சிறந்த பொருத்தம்.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="featured" class="section">
+            <div class="section__heading">
+                <h2>பிரதான சிறுதானியங்கள்</h2>
+                <p>சிறுதானியங்கள் உடல் சக்தியையும் செரிமானத்தையும் மேம்படுத்த உதவும் பரவலான பொருட்களாகும்.</p>
+            </div>
+            <div class="cards-grid">
+                <div class="card featured">
+                    <span class="material-symbols-outlined card__icon">spa</span>
+                    <img src="{{ url_for('static', filename='kambu.jpg') }}" alt="கம்பு">
+                    <div class="card-content">
+                        <h3>கம்பு (Kambu)</h3>
+                        <p>வெளிவுறக் கூடிய சக்தி மற்றும் இரும்பின் நல்ல ஆதாரம். கூழ் மற்றும் சாதமாக மிகவும் சிறந்தது.</p>
+                        <div class="card-details">
+                            <strong>உபயோகங்கள்:</strong> கம்பு சாதம், கூழ், ரொட்டி<br>
+                            <strong>கலோரிகள்:</strong> 378 kcal / 100g
+                        </div>
+                    </div>
+                </div>
+                <div class="card featured">
+                    <span class="material-symbols-outlined card__icon">local_florist</span>
+                    <img src="{{ url_for('static', filename='kelvaragu.jpg') }}" alt="கேழ்வரகு">
+                    <div class="card-content">
+                        <h3>கேழ்வரகு (Ragi)</h3>
+                        <p>சிறந்த கால்சியம் மற்றும் புரதத்துடன் எலும்புகளை வலுப்படுத்தும் பாரம்பரிய தானியம்.</p>
+                        <div class="card-details">
+                            <strong>உபயோகங்கள்:</strong> கூழ், ரொட்டி, முட்டைக்கோஸ்<br>
+                            <strong>கலோரிகள்:</strong> 328 kcal / 100g
+                        </div>
+                    </div>
+                </div>
+                <div class="card featured">
+                    <span class="material-symbols-outlined card__icon">water_drop</span>
+                    <img src="{{ url_for('static', filename='thinai.jpg') }}" alt="தினை">
+                    <div class="card-content">
+                        <h3>தினை (Thinai)</h3>
+                        <p>மிக நீடித்த செரிமானத்திற்கும் சர்க்கரை கட்டுப்பாட்டிற்கும் உகந்தது.</p>
+                        <div class="card-details">
+                            <strong>உபயோகங்கள்:</strong> சாதம், உப்புமா, பொரியல்<br>
+                            <strong>கலோரிகள்:</strong> 351 kcal / 100g
+                        </div>
+                    </div>
+                </div>
+                <div class="card featured">
+                    <span class="material-symbols-outlined card__icon">grain</span>
+                    <img src="{{ url_for('static', filename='samai.jpg') }}" alt="சாமை">
+                    <div class="card-content">
+                        <h3>சாமை (Samai)</h3>
+                        <p>அதிக புரதம் மற்றும் நார்ச்சத்து கொண்ட சிறிய தானியம், சர்க்கரை கட்டுப்பாட்டிற்காக சிறந்தது.</p>
+                        <div class="card-details">
+                            <strong>உபயோகங்கள்:</strong> உப்புமா, சாதம், பொரியல்<br>
+                            <strong>கலோரிகள்:</strong> 346 kcal / 100g
+                        </div>
+                    </div>
+                </div>
+                <div class="card featured">
+                    <span class="material-symbols-outlined card__icon">eco</span>
+                    <img src="{{ url_for('static', filename='varagu1.jpg') }}" alt="வரகு">
+                    <div class="card-content">
+                        <h3>வரகு (Varagu)</h3>
+                        <p>எடை நிர்வாகத்திற்கு உதவும் நார்ச்சத்து மற்றும் மெக்னீசியம் நிறைந்த தானியம்.</p>
+                        <div class="card-details">
+                            <strong>உபயோகங்கள்:</strong> சாதம், கிச்சடி, ரொட்டி<br>
+                            <strong>கலோரிகள்:</strong> 379 kcal / 100g
+                        </div>
+                    </div>
+                </div>
+                <div class="card featured">
+                    <span class="material-symbols-outlined card__icon">fitness_center</span>
+                    <img src="{{ url_for('static', filename='kuthiraivali.jpg') }}" alt="குதிரைவாலி">
+                    <div class="card-content">
+                        <h3>குதிரைவாலி (Kuthiraivali)</h3>
+                        <p>உடல் சக்தியை மேம்படுத்தி, இயற்கையான கால்சியம் ஆதாரமாக திகழ்கிறது.</p>
+                        <div class="card-details">
+                            <strong>உபயோகங்கள்:</strong> சாதம், பொரியல், கூழ்<br>
+                            <strong>கலோரிகள்:</strong> 349 kcal / 100g
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 சிறுதானியங்கள். இயற்கை ஆரோக்கியத்தை உங்கள் வீட்டிற்குக் கொண்டு வாருங்கள்.</p>
+    </footer>
+
+    <script>
+        function scrollToFeatured() {
+            const section = document.getElementById('featured');
+            section.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function scrollToAbout() {
+            const section = document.getElementById('about');
+            section.scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
